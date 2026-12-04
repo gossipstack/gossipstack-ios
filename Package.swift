@@ -12,8 +12,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "GossipStack",
-            url: "https://github.com/gossipstack/gossipstack-ios/releases/download/2.0.0/GossipStack.xcframework.zip",
-            checksum: "a1ab27de494784f35825e1b29ccbaf369c24f24c367d0286eca42bde60c6d737"
+            url: "https://github.com/gossipstack/gossipstack-ios/releases/download/2.0.1/GossipStack.xcframework.zip",
+            checksum: "3f45caa764990ef2f34dd4d4abc2f7db959a80af56f250926aaef64ddcc75ea5"
         ),
     ]
 )

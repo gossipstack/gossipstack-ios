@@ -149,7 +149,7 @@ extension GossipStack::GSKMentionSuggestionDelegate {
   #endif
 }
 public protocol GSKUIToastDelegate : AnyObject {
-  func gossipStack(_ sdk: GossipStack::GossipStackSDK, didReceiveToastEvent event: GossipStack::GSKToastEvent)
+  @_Concurrency::MainActor func gossipStack(_ sdk: GossipStack::GossipStackSDK, didReceiveToastEvent event: GossipStack::GSKToastEvent)
 }
 @_Concurrency::MainActor @preconcurrency public struct GSKChronicleDetailView : SwiftUICore::View {
   @_Concurrency::MainActor @preconcurrency public var eventCallbacks: GossipStack::GSKInteractionCallbacks
@@ -175,6 +175,8 @@ extension SwiftUICore::View {
   }
   public typealias Body = @_opaqueReturnTypeOf("$s11GossipStack25GSKChronicleSearchBarViewV4bodyQrvp", 0) __
 }
+
+
 @_Concurrency::MainActor @preconcurrency public struct GSKChronicleView : SwiftUICore::View {
   @_Concurrency::MainActor @preconcurrency public var eventCallbacks: GossipStack::GSKInteractionCallbacks
   @_Concurrency::MainActor @preconcurrency public func onThreadSelected(_ action: @escaping (_ postId: Swift::Int) -> Swift::Void) -> GossipStack::GSKChronicleView
@@ -354,6 +356,9 @@ public struct GSKPostAuthor {
   public let avatarURL: Foundation::URL?
   public let badgeURL: Foundation::URL?
   public let role: Swift::String?
+  public var canDisplayVerifiedCheckmark: Swift::Bool {
+    get
+  }
   public init(id: Swift::Int, userId: Swift::Int?, username: Swift::String, handle: Swift::String?, avatarURL: Foundation::URL?, badgeURL: Foundation::URL?, role: Swift::String?)
   public var initial: Swift::String {
     get
@@ -516,7 +521,6 @@ public enum GSKToastEventType : Swift::String {
   case postRepliesFetchSuccess
   case postReportError
   case postCreateError
-  case postReplyCreateError
   case postUpdateError
   case postDeleteError
   case postPermalinkError
@@ -619,6 +623,7 @@ extension GossipStack::GSKEchoPreview : GossipStack::GSKInteractionModifiable {
   }
   public typealias Body = @_opaqueReturnTypeOf("$s11GossipStack11GSKPollViewV4bodyQrvp", 0) __
 }
+
 public struct GSKEchoActionButtonTheme {
   public var buttonColor: SwiftUICore::Color
   public var activeButtonColor: SwiftUICore::Color
@@ -638,7 +643,14 @@ public struct GSKBottomSheetTheme {
 }
 public struct GSKChronicleViewTheme {
   public var backgroundColor: SwiftUICore::Color
-  public init(backgroundColor: SwiftUICore::Color = GSKThemeColor.color("gsEchoBackground"))
+  public var searchBarBackgroundColor: SwiftUICore::Color
+  public var searchCancelButtonTextColor: SwiftUICore::Color
+  public var searchClearButtonColor: SwiftUICore::Color
+  public var searchResultsBackgroundColor: SwiftUICore::Color
+  public var searchSuggestionTitleColor: SwiftUICore::Color
+  public var searchSuggestionSubtitleColor: SwiftUICore::Color
+  public var searchSuggestionBackgroundColor: SwiftUICore::Color
+  public init(backgroundColor: SwiftUICore::Color = GSKThemeColor.color("gsEchoBackground"), searchBarBackgroundColor: SwiftUICore::Color = GSKThemeColor.color("gsChronicleSearchBarBackground"), searchCancelButtonTextColor: SwiftUICore::Color = GSKThemeColor.color("gsChronicleSearchCancelButtonText"), searchClearButtonColor: SwiftUICore::Color = GSKThemeColor.color("gsChronicleSearchClearButton"), searchResultsBackgroundColor: SwiftUICore::Color = GSKThemeColor.color("gsChronicleSearchResultsBackground"), searchSuggestionTitleColor: SwiftUICore::Color = GSKThemeColor.color("gsChronicleSearchSuggestionTitle"), searchSuggestionSubtitleColor: SwiftUICore::Color = GSKThemeColor.color("gsChronicleSearchSuggestionSubtitle"), searchSuggestionBackgroundColor: SwiftUICore::Color = GSKThemeColor.color("gsChronicleSearchSuggestionBackground"))
 }
 public struct GSKContentViewTheme {
   public var usernameTextColor: SwiftUICore::Color

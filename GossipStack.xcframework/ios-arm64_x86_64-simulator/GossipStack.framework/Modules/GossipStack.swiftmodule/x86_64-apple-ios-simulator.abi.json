@@ -2421,23 +2421,6 @@
       },
       {
         "kind": "Import",
-        "name": "Combine",
-        "printedName": "Combine",
-        "declKind": "Import",
-        "moduleName": "GossipStack"
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "GossipStack",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "Import",
         "name": "os.log",
         "printedName": "os.log",
         "declKind": "Import",
@@ -3991,6 +3974,7 @@
             "sugared_genericSig": "<Self where Self : GossipStack.GSKUIToastDelegate>",
             "protocolReq": true,
             "declAttributes": [
+              "Custom",
               "RawDocComment"
             ],
             "reqNewWitnessTableEntry": true,
@@ -5076,6 +5060,26 @@
         "printedName": "SwiftUI",
         "declKind": "Import",
         "moduleName": "GossipStack"
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "GossipStack",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "GossipStack",
+        "declAttributes": [
+          "RawDocComment"
+        ]
       },
       {
         "kind": "Import",
@@ -8494,6 +8498,47 @@
         "declAttributes": [
           "RawDocComment"
         ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "GossipStack",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "GossipStack"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "GossipStack",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "os",
+        "printedName": "os",
+        "declKind": "Import",
+        "moduleName": "GossipStack"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "GossipStack"
       },
       {
         "kind": "Import",
@@ -12496,6 +12541,47 @@
                 "mangledName": "$s11GossipStack13GSKPostAuthorV4roleSSSgvg",
                 "moduleName": "GossipStack",
                 "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "canDisplayVerifiedCheckmark",
+            "printedName": "canDisplayVerifiedCheckmark",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:11GossipStack13GSKPostAuthorV27canDisplayVerifiedCheckmarkSbvp",
+            "mangledName": "$s11GossipStack13GSKPostAuthorV27canDisplayVerifiedCheckmarkSbvp",
+            "moduleName": "GossipStack",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11GossipStack13GSKPostAuthorV27canDisplayVerifiedCheckmarkSbvg",
+                "mangledName": "$s11GossipStack13GSKPostAuthorV27canDisplayVerifiedCheckmarkSbvg",
+                "moduleName": "GossipStack",
                 "accessorKind": "get"
               }
             ]
@@ -17169,13 +17255,6 @@
       },
       {
         "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "GossipStack"
-      },
-      {
-        "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
         "declKind": "Import",
@@ -17998,6 +18077,16 @@
             "usr": "s:s9EscapableP",
             "mangledName": "$ss9EscapableP"
           }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "GossipStack",
+        "declAttributes": [
+          "RawDocComment"
         ]
       },
       {
@@ -19947,46 +20036,6 @@
             "declKind": "EnumElement",
             "usr": "s:11GossipStack17GSKToastEventTypeO15postCreateErroryA2CmF",
             "mangledName": "$s11GossipStack17GSKToastEventTypeO15postCreateErroryA2CmF",
-            "moduleName": "GossipStack",
-            "declAttributes": [
-              "RawDocComment"
-            ]
-          },
-          {
-            "kind": "Var",
-            "name": "postReplyCreateError",
-            "printedName": "postReplyCreateError",
-            "children": [
-              {
-                "kind": "TypeFunc",
-                "name": "Function",
-                "printedName": "(GossipStack.GSKToastEventType.Type) -> GossipStack.GSKToastEventType",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "GSKToastEventType",
-                    "printedName": "GossipStack.GSKToastEventType",
-                    "usr": "s:11GossipStack17GSKToastEventTypeO"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Metatype",
-                    "printedName": "GossipStack.GSKToastEventType.Type",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "GSKToastEventType",
-                        "printedName": "GossipStack.GSKToastEventType",
-                        "usr": "s:11GossipStack17GSKToastEventTypeO"
-                      }
-                    ]
-                  }
-                ]
-              }
-            ],
-            "declKind": "EnumElement",
-            "usr": "s:11GossipStack17GSKToastEventTypeO20postReplyCreateErroryA2CmF",
-            "mangledName": "$s11GossipStack17GSKToastEventTypeO20postReplyCreateErroryA2CmF",
             "moduleName": "GossipStack",
             "declAttributes": [
               "RawDocComment"
@@ -22813,6 +22862,16 @@
       },
       {
         "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "GossipStack",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
         "declKind": "Import",
@@ -23967,9 +24026,611 @@
             ]
           },
           {
+            "kind": "Var",
+            "name": "searchBarBackgroundColor",
+            "printedName": "searchBarBackgroundColor",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Color",
+                "printedName": "SwiftUI.Color",
+                "usr": "s:7SwiftUI5ColorV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:11GossipStack21GSKChronicleViewThemeV24searchBarBackgroundColor7SwiftUI0I0Vvp",
+            "mangledName": "$s11GossipStack21GSKChronicleViewThemeV24searchBarBackgroundColor7SwiftUI0I0Vvp",
+            "moduleName": "GossipStack",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Color",
+                    "printedName": "SwiftUI.Color",
+                    "usr": "s:7SwiftUI5ColorV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11GossipStack21GSKChronicleViewThemeV24searchBarBackgroundColor7SwiftUI0I0Vvg",
+                "mangledName": "$s11GossipStack21GSKChronicleViewThemeV24searchBarBackgroundColor7SwiftUI0I0Vvg",
+                "moduleName": "GossipStack",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Color",
+                    "printedName": "SwiftUI.Color",
+                    "usr": "s:7SwiftUI5ColorV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11GossipStack21GSKChronicleViewThemeV24searchBarBackgroundColor7SwiftUI0I0Vvs",
+                "mangledName": "$s11GossipStack21GSKChronicleViewThemeV24searchBarBackgroundColor7SwiftUI0I0Vvs",
+                "moduleName": "GossipStack",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11GossipStack21GSKChronicleViewThemeV24searchBarBackgroundColor7SwiftUI0I0VvM",
+                "mangledName": "$s11GossipStack21GSKChronicleViewThemeV24searchBarBackgroundColor7SwiftUI0I0VvM",
+                "moduleName": "GossipStack",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "searchCancelButtonTextColor",
+            "printedName": "searchCancelButtonTextColor",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Color",
+                "printedName": "SwiftUI.Color",
+                "usr": "s:7SwiftUI5ColorV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:11GossipStack21GSKChronicleViewThemeV27searchCancelButtonTextColor7SwiftUI0J0Vvp",
+            "mangledName": "$s11GossipStack21GSKChronicleViewThemeV27searchCancelButtonTextColor7SwiftUI0J0Vvp",
+            "moduleName": "GossipStack",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Color",
+                    "printedName": "SwiftUI.Color",
+                    "usr": "s:7SwiftUI5ColorV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11GossipStack21GSKChronicleViewThemeV27searchCancelButtonTextColor7SwiftUI0J0Vvg",
+                "mangledName": "$s11GossipStack21GSKChronicleViewThemeV27searchCancelButtonTextColor7SwiftUI0J0Vvg",
+                "moduleName": "GossipStack",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Color",
+                    "printedName": "SwiftUI.Color",
+                    "usr": "s:7SwiftUI5ColorV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11GossipStack21GSKChronicleViewThemeV27searchCancelButtonTextColor7SwiftUI0J0Vvs",
+                "mangledName": "$s11GossipStack21GSKChronicleViewThemeV27searchCancelButtonTextColor7SwiftUI0J0Vvs",
+                "moduleName": "GossipStack",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11GossipStack21GSKChronicleViewThemeV27searchCancelButtonTextColor7SwiftUI0J0VvM",
+                "mangledName": "$s11GossipStack21GSKChronicleViewThemeV27searchCancelButtonTextColor7SwiftUI0J0VvM",
+                "moduleName": "GossipStack",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "searchClearButtonColor",
+            "printedName": "searchClearButtonColor",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Color",
+                "printedName": "SwiftUI.Color",
+                "usr": "s:7SwiftUI5ColorV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:11GossipStack21GSKChronicleViewThemeV22searchClearButtonColor7SwiftUI0I0Vvp",
+            "mangledName": "$s11GossipStack21GSKChronicleViewThemeV22searchClearButtonColor7SwiftUI0I0Vvp",
+            "moduleName": "GossipStack",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Color",
+                    "printedName": "SwiftUI.Color",
+                    "usr": "s:7SwiftUI5ColorV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11GossipStack21GSKChronicleViewThemeV22searchClearButtonColor7SwiftUI0I0Vvg",
+                "mangledName": "$s11GossipStack21GSKChronicleViewThemeV22searchClearButtonColor7SwiftUI0I0Vvg",
+                "moduleName": "GossipStack",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Color",
+                    "printedName": "SwiftUI.Color",
+                    "usr": "s:7SwiftUI5ColorV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11GossipStack21GSKChronicleViewThemeV22searchClearButtonColor7SwiftUI0I0Vvs",
+                "mangledName": "$s11GossipStack21GSKChronicleViewThemeV22searchClearButtonColor7SwiftUI0I0Vvs",
+                "moduleName": "GossipStack",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11GossipStack21GSKChronicleViewThemeV22searchClearButtonColor7SwiftUI0I0VvM",
+                "mangledName": "$s11GossipStack21GSKChronicleViewThemeV22searchClearButtonColor7SwiftUI0I0VvM",
+                "moduleName": "GossipStack",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "searchResultsBackgroundColor",
+            "printedName": "searchResultsBackgroundColor",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Color",
+                "printedName": "SwiftUI.Color",
+                "usr": "s:7SwiftUI5ColorV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:11GossipStack21GSKChronicleViewThemeV28searchResultsBackgroundColor7SwiftUI0I0Vvp",
+            "mangledName": "$s11GossipStack21GSKChronicleViewThemeV28searchResultsBackgroundColor7SwiftUI0I0Vvp",
+            "moduleName": "GossipStack",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Color",
+                    "printedName": "SwiftUI.Color",
+                    "usr": "s:7SwiftUI5ColorV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11GossipStack21GSKChronicleViewThemeV28searchResultsBackgroundColor7SwiftUI0I0Vvg",
+                "mangledName": "$s11GossipStack21GSKChronicleViewThemeV28searchResultsBackgroundColor7SwiftUI0I0Vvg",
+                "moduleName": "GossipStack",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Color",
+                    "printedName": "SwiftUI.Color",
+                    "usr": "s:7SwiftUI5ColorV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11GossipStack21GSKChronicleViewThemeV28searchResultsBackgroundColor7SwiftUI0I0Vvs",
+                "mangledName": "$s11GossipStack21GSKChronicleViewThemeV28searchResultsBackgroundColor7SwiftUI0I0Vvs",
+                "moduleName": "GossipStack",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11GossipStack21GSKChronicleViewThemeV28searchResultsBackgroundColor7SwiftUI0I0VvM",
+                "mangledName": "$s11GossipStack21GSKChronicleViewThemeV28searchResultsBackgroundColor7SwiftUI0I0VvM",
+                "moduleName": "GossipStack",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "searchSuggestionTitleColor",
+            "printedName": "searchSuggestionTitleColor",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Color",
+                "printedName": "SwiftUI.Color",
+                "usr": "s:7SwiftUI5ColorV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:11GossipStack21GSKChronicleViewThemeV26searchSuggestionTitleColor7SwiftUI0I0Vvp",
+            "mangledName": "$s11GossipStack21GSKChronicleViewThemeV26searchSuggestionTitleColor7SwiftUI0I0Vvp",
+            "moduleName": "GossipStack",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Color",
+                    "printedName": "SwiftUI.Color",
+                    "usr": "s:7SwiftUI5ColorV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11GossipStack21GSKChronicleViewThemeV26searchSuggestionTitleColor7SwiftUI0I0Vvg",
+                "mangledName": "$s11GossipStack21GSKChronicleViewThemeV26searchSuggestionTitleColor7SwiftUI0I0Vvg",
+                "moduleName": "GossipStack",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Color",
+                    "printedName": "SwiftUI.Color",
+                    "usr": "s:7SwiftUI5ColorV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11GossipStack21GSKChronicleViewThemeV26searchSuggestionTitleColor7SwiftUI0I0Vvs",
+                "mangledName": "$s11GossipStack21GSKChronicleViewThemeV26searchSuggestionTitleColor7SwiftUI0I0Vvs",
+                "moduleName": "GossipStack",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11GossipStack21GSKChronicleViewThemeV26searchSuggestionTitleColor7SwiftUI0I0VvM",
+                "mangledName": "$s11GossipStack21GSKChronicleViewThemeV26searchSuggestionTitleColor7SwiftUI0I0VvM",
+                "moduleName": "GossipStack",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "searchSuggestionSubtitleColor",
+            "printedName": "searchSuggestionSubtitleColor",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Color",
+                "printedName": "SwiftUI.Color",
+                "usr": "s:7SwiftUI5ColorV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:11GossipStack21GSKChronicleViewThemeV29searchSuggestionSubtitleColor7SwiftUI0I0Vvp",
+            "mangledName": "$s11GossipStack21GSKChronicleViewThemeV29searchSuggestionSubtitleColor7SwiftUI0I0Vvp",
+            "moduleName": "GossipStack",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Color",
+                    "printedName": "SwiftUI.Color",
+                    "usr": "s:7SwiftUI5ColorV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11GossipStack21GSKChronicleViewThemeV29searchSuggestionSubtitleColor7SwiftUI0I0Vvg",
+                "mangledName": "$s11GossipStack21GSKChronicleViewThemeV29searchSuggestionSubtitleColor7SwiftUI0I0Vvg",
+                "moduleName": "GossipStack",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Color",
+                    "printedName": "SwiftUI.Color",
+                    "usr": "s:7SwiftUI5ColorV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11GossipStack21GSKChronicleViewThemeV29searchSuggestionSubtitleColor7SwiftUI0I0Vvs",
+                "mangledName": "$s11GossipStack21GSKChronicleViewThemeV29searchSuggestionSubtitleColor7SwiftUI0I0Vvs",
+                "moduleName": "GossipStack",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11GossipStack21GSKChronicleViewThemeV29searchSuggestionSubtitleColor7SwiftUI0I0VvM",
+                "mangledName": "$s11GossipStack21GSKChronicleViewThemeV29searchSuggestionSubtitleColor7SwiftUI0I0VvM",
+                "moduleName": "GossipStack",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "searchSuggestionBackgroundColor",
+            "printedName": "searchSuggestionBackgroundColor",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Color",
+                "printedName": "SwiftUI.Color",
+                "usr": "s:7SwiftUI5ColorV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:11GossipStack21GSKChronicleViewThemeV31searchSuggestionBackgroundColor7SwiftUI0I0Vvp",
+            "mangledName": "$s11GossipStack21GSKChronicleViewThemeV31searchSuggestionBackgroundColor7SwiftUI0I0Vvp",
+            "moduleName": "GossipStack",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Color",
+                    "printedName": "SwiftUI.Color",
+                    "usr": "s:7SwiftUI5ColorV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11GossipStack21GSKChronicleViewThemeV31searchSuggestionBackgroundColor7SwiftUI0I0Vvg",
+                "mangledName": "$s11GossipStack21GSKChronicleViewThemeV31searchSuggestionBackgroundColor7SwiftUI0I0Vvg",
+                "moduleName": "GossipStack",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Color",
+                    "printedName": "SwiftUI.Color",
+                    "usr": "s:7SwiftUI5ColorV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11GossipStack21GSKChronicleViewThemeV31searchSuggestionBackgroundColor7SwiftUI0I0Vvs",
+                "mangledName": "$s11GossipStack21GSKChronicleViewThemeV31searchSuggestionBackgroundColor7SwiftUI0I0Vvs",
+                "moduleName": "GossipStack",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11GossipStack21GSKChronicleViewThemeV31searchSuggestionBackgroundColor7SwiftUI0I0VvM",
+                "mangledName": "$s11GossipStack21GSKChronicleViewThemeV31searchSuggestionBackgroundColor7SwiftUI0I0VvM",
+                "moduleName": "GossipStack",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
             "kind": "Constructor",
             "name": "init",
-            "printedName": "init(backgroundColor:)",
+            "printedName": "init(backgroundColor:searchBarBackgroundColor:searchCancelButtonTextColor:searchClearButtonColor:searchResultsBackgroundColor:searchSuggestionTitleColor:searchSuggestionSubtitleColor:searchSuggestionBackgroundColor:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -23983,11 +24644,60 @@
                 "printedName": "SwiftUI.Color",
                 "hasDefaultArg": true,
                 "usr": "s:7SwiftUI5ColorV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Color",
+                "printedName": "SwiftUI.Color",
+                "hasDefaultArg": true,
+                "usr": "s:7SwiftUI5ColorV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Color",
+                "printedName": "SwiftUI.Color",
+                "hasDefaultArg": true,
+                "usr": "s:7SwiftUI5ColorV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Color",
+                "printedName": "SwiftUI.Color",
+                "hasDefaultArg": true,
+                "usr": "s:7SwiftUI5ColorV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Color",
+                "printedName": "SwiftUI.Color",
+                "hasDefaultArg": true,
+                "usr": "s:7SwiftUI5ColorV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Color",
+                "printedName": "SwiftUI.Color",
+                "hasDefaultArg": true,
+                "usr": "s:7SwiftUI5ColorV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Color",
+                "printedName": "SwiftUI.Color",
+                "hasDefaultArg": true,
+                "usr": "s:7SwiftUI5ColorV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Color",
+                "printedName": "SwiftUI.Color",
+                "hasDefaultArg": true,
+                "usr": "s:7SwiftUI5ColorV"
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:11GossipStack21GSKChronicleViewThemeV15backgroundColorAC7SwiftUI0G0V_tcfc",
-            "mangledName": "$s11GossipStack21GSKChronicleViewThemeV15backgroundColorAC7SwiftUI0G0V_tcfc",
+            "usr": "s:11GossipStack21GSKChronicleViewThemeV15backgroundColor019searchBarBackgroundG00h16CancelButtonTextG00h5ClearlG00h7ResultsjG00h15SuggestionTitleG00hp8SubtitleG00hpjG0AC7SwiftUI0G0V_A7Ntcfc",
+            "mangledName": "$s11GossipStack21GSKChronicleViewThemeV15backgroundColor019searchBarBackgroundG00h16CancelButtonTextG00h5ClearlG00h7ResultsjG00h15SuggestionTitleG00hp8SubtitleG00hpjG0AC7SwiftUI0G0V_A7Ntcfc",
             "moduleName": "GossipStack",
             "declAttributes": [
               "AccessControl",
@@ -32869,28 +33579,28 @@
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/AuthUserService\/AuthenticatedUser.swift",
       "kind": "Dictionary",
-      "offset": 1735,
+      "offset": 2129,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/AuthUserService\/AuthenticatedUser.swift",
       "kind": "Array",
-      "offset": 2128,
+      "offset": 2522,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/AuthUserService\/AuthenticatedUser.swift",
       "kind": "Array",
-      "offset": 2214,
+      "offset": 2608,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/AuthUserService\/AuthenticatedUser.swift",
       "kind": "Array",
-      "offset": 2347,
+      "offset": 2741,
       "length": 2,
       "value": "[]"
     },
@@ -32914,20 +33624,6 @@
       "offset": 2974,
       "length": 4,
       "value": "true"
-    },
-    {
-      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Core\/GSKInternalNotificationService.swift",
-      "kind": "Dictionary",
-      "offset": 8894,
-      "length": 3,
-      "value": "[]"
-    },
-    {
-      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Core\/GSKInternalNotificationService.swift",
-      "kind": "FloatLiteral",
-      "offset": 11268,
-      "length": 3,
-      "value": "1.0"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Core\/GSKLogger.swift",
@@ -32981,9 +33677,16 @@
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Core\/GSKSDKVersion.swift",
       "kind": "StringLiteral",
-      "offset": 1030,
-      "length": 7,
-      "value": "\"2.0.0\""
+      "offset": 1247,
+      "length": 28,
+      "value": "\"CFBundleShortVersionString\""
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Core\/GSKSDKVersion.swift",
+      "kind": "StringLiteral",
+      "offset": 1291,
+      "length": 13,
+      "value": "\"unavailable\""
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleDetailView\/Views\/GSKChronicleDetailView.swift",
@@ -33002,7 +33705,21 @@
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleHandlers\/ChronicleViewHandler.swift",
       "kind": "BooleanLiteral",
-      "offset": 4903,
+      "offset": 1077,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleHandlers\/ChronicleViewHandler.swift",
+      "kind": "BooleanLiteral",
+      "offset": 5846,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleHandlers\/ChronicleViewHandler.swift",
+      "kind": "BooleanLiteral",
+      "offset": 5927,
       "length": 5,
       "value": "false"
     },
@@ -33037,7 +33754,7 @@
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleSearchView\/Views\/ChronicleSearchBarView.swift",
       "kind": "StringLiteral",
-      "offset": 4617,
+      "offset": 4693,
       "length": 2,
       "value": "\"\""
     },
@@ -33539,6 +34256,41 @@
       "value": "4.0"
     },
     {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/CardFeedTemplate\/CardFeedConstants.swift",
+      "kind": "FloatLiteral",
+      "offset": 999,
+      "length": 3,
+      "value": "2.0"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/CardFeedTemplate\/CardFeedConstants.swift",
+      "kind": "FloatLiteral",
+      "offset": 1069,
+      "length": 4,
+      "value": "10.0"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/CardFeedTemplate\/CardFeedConstants.swift",
+      "kind": "FloatLiteral",
+      "offset": 1133,
+      "length": 4,
+      "value": "20.0"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/CardFeedTemplate\/FeedTemplateActionBarView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1357,
+      "length": 2,
+      "value": "28"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/CardFeedTemplate\/FeedTemplateActionBarView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1446,
+      "length": 2,
+      "value": "15"
+    },
+    {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/CardFeedTemplate\/ThreadCardTemplateFeedPollView.swift",
       "kind": "BooleanLiteral",
       "offset": 1030,
@@ -33555,119 +34307,105 @@
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/CardFeedTemplate\/ThreadCardTemplateFeedPollView.swift",
       "kind": "IntegerLiteral",
-      "offset": 1420,
+      "offset": 1367,
       "length": 2,
       "value": "24"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/CardFeedTemplate\/ThreadCardTemplateFeedPollView.swift",
       "kind": "IntegerLiteral",
-      "offset": 1469,
+      "offset": 1416,
       "length": 1,
       "value": "4"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/CardFeedTemplate\/ThreadCardTemplateFeedPollView.swift",
       "kind": "IntegerLiteral",
-      "offset": 1473,
+      "offset": 1420,
       "length": 1,
       "value": "5"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/CardFeedTemplate\/ThreadCardTemplateFeedPollView.swift",
       "kind": "IntegerLiteral",
-      "offset": 1529,
+      "offset": 1476,
       "length": 2,
       "value": "16"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/CardFeedTemplate\/ThreadCardTemplateFeedPollView.swift",
       "kind": "IntegerLiteral",
-      "offset": 1584,
+      "offset": 1531,
       "length": 2,
       "value": "14"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/CardFeedTemplate\/ThreadCardTemplateFeedPollView.swift",
       "kind": "IntegerLiteral",
-      "offset": 1628,
+      "offset": 1575,
       "length": 2,
       "value": "44"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/CardFeedTemplate\/ThreadCardTemplateFeedPollView.swift",
       "kind": "IntegerLiteral",
-      "offset": 1680,
+      "offset": 1627,
       "length": 2,
       "value": "22"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/CardFeedTemplate\/ThreadCardTemplateFeedPollView.swift",
       "kind": "IntegerLiteral",
-      "offset": 1731,
+      "offset": 1678,
       "length": 2,
       "value": "60"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/CardFeedTemplate\/ThreadCardTemplateFeedPollView.swift",
       "kind": "IntegerLiteral",
-      "offset": 1789,
+      "offset": 1736,
       "length": 2,
       "value": "16"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/CardFeedTemplate\/ThreadCardTemplateFeedPollView.swift",
       "kind": "IntegerLiteral",
-      "offset": 1843,
+      "offset": 1790,
       "length": 2,
       "value": "20"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/CardFeedTemplate\/ThreadCardTemplateFeedPollView.swift",
       "kind": "IntegerLiteral",
-      "offset": 1891,
+      "offset": 1838,
       "length": 3,
       "value": "260"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/CardFeedTemplate\/ThreadCardTemplateFeedPollView.swift",
       "kind": "IntegerLiteral",
-      "offset": 1942,
-      "length": 2,
-      "value": "28"
-    },
-    {
-      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/CardFeedTemplate\/ThreadCardTemplateFeedPollView.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1997,
+      "offset": 1894,
       "length": 3,
       "value": "510"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/CardFeedTemplate\/ThreadCardTemplateFeedPollView.swift",
       "kind": "IntegerLiteral",
-      "offset": 2091,
+      "offset": 1988,
       "length": 2,
       "value": "15"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/CardFeedTemplate\/ThreadCardTemplateFeedPollView.swift",
       "kind": "IntegerLiteral",
-      "offset": 2169,
+      "offset": 2066,
       "length": 2,
       "value": "13"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/CardFeedTemplate\/ThreadCardTemplateFeedPollView.swift",
       "kind": "IntegerLiteral",
-      "offset": 2244,
-      "length": 2,
-      "value": "15"
-    },
-    {
-      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/CardFeedTemplate\/ThreadCardTemplateFeedPollView.swift",
-      "kind": "IntegerLiteral",
-      "offset": 2316,
+      "offset": 2141,
       "length": 2,
       "value": "15"
     },
@@ -33688,126 +34426,112 @@
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/CardFeedTemplate\/ThreadCardTemplateFeedView.swift",
       "kind": "IntegerLiteral",
-      "offset": 1412,
+      "offset": 1359,
       "length": 2,
       "value": "24"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/CardFeedTemplate\/ThreadCardTemplateFeedView.swift",
       "kind": "IntegerLiteral",
-      "offset": 1461,
+      "offset": 1408,
       "length": 1,
       "value": "4"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/CardFeedTemplate\/ThreadCardTemplateFeedView.swift",
       "kind": "IntegerLiteral",
-      "offset": 1465,
+      "offset": 1412,
       "length": 1,
       "value": "5"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/CardFeedTemplate\/ThreadCardTemplateFeedView.swift",
       "kind": "IntegerLiteral",
-      "offset": 1521,
+      "offset": 1468,
       "length": 2,
       "value": "16"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/CardFeedTemplate\/ThreadCardTemplateFeedView.swift",
       "kind": "IntegerLiteral",
-      "offset": 1576,
+      "offset": 1523,
       "length": 2,
       "value": "14"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/CardFeedTemplate\/ThreadCardTemplateFeedView.swift",
       "kind": "IntegerLiteral",
-      "offset": 1620,
+      "offset": 1567,
       "length": 2,
       "value": "44"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/CardFeedTemplate\/ThreadCardTemplateFeedView.swift",
       "kind": "IntegerLiteral",
-      "offset": 1672,
+      "offset": 1619,
       "length": 2,
       "value": "22"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/CardFeedTemplate\/ThreadCardTemplateFeedView.swift",
       "kind": "IntegerLiteral",
-      "offset": 1723,
+      "offset": 1670,
       "length": 2,
       "value": "60"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/CardFeedTemplate\/ThreadCardTemplateFeedView.swift",
       "kind": "IntegerLiteral",
-      "offset": 1781,
+      "offset": 1728,
       "length": 2,
       "value": "16"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/CardFeedTemplate\/ThreadCardTemplateFeedView.swift",
       "kind": "IntegerLiteral",
-      "offset": 1835,
+      "offset": 1782,
       "length": 2,
       "value": "20"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/CardFeedTemplate\/ThreadCardTemplateFeedView.swift",
       "kind": "IntegerLiteral",
-      "offset": 1883,
+      "offset": 1830,
       "length": 3,
       "value": "260"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/CardFeedTemplate\/ThreadCardTemplateFeedView.swift",
       "kind": "IntegerLiteral",
-      "offset": 1934,
-      "length": 2,
-      "value": "28"
-    },
-    {
-      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/CardFeedTemplate\/ThreadCardTemplateFeedView.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1989,
+      "offset": 1886,
       "length": 3,
       "value": "510"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/CardFeedTemplate\/ThreadCardTemplateFeedView.swift",
       "kind": "IntegerLiteral",
-      "offset": 2048,
-      "length": 3,
-      "value": "200"
+      "offset": 1945,
+      "length": 2,
+      "value": "50"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/CardFeedTemplate\/ThreadCardTemplateFeedView.swift",
       "kind": "IntegerLiteral",
-      "offset": 2142,
+      "offset": 2038,
       "length": 2,
       "value": "15"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/CardFeedTemplate\/ThreadCardTemplateFeedView.swift",
       "kind": "IntegerLiteral",
-      "offset": 2220,
+      "offset": 2116,
       "length": 2,
       "value": "13"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/CardFeedTemplate\/ThreadCardTemplateFeedView.swift",
       "kind": "IntegerLiteral",
-      "offset": 2295,
-      "length": 2,
-      "value": "15"
-    },
-    {
-      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/CardFeedTemplate\/ThreadCardTemplateFeedView.swift",
-      "kind": "IntegerLiteral",
-      "offset": 2367,
+      "offset": 2191,
       "length": 2,
       "value": "15"
     },
@@ -33898,49 +34622,35 @@
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/CardFeedTemplate\/ThreadDetailCardTemplateFeedView.swift",
       "kind": "IntegerLiteral",
-      "offset": 1681,
-      "length": 2,
-      "value": "28"
-    },
-    {
-      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/CardFeedTemplate\/ThreadDetailCardTemplateFeedView.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1774,
+      "offset": 1724,
       "length": 2,
       "value": "15"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/CardFeedTemplate\/ThreadDetailCardTemplateFeedView.swift",
       "kind": "IntegerLiteral",
-      "offset": 1852,
+      "offset": 1802,
       "length": 2,
       "value": "13"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/CardFeedTemplate\/ThreadDetailCardTemplateFeedView.swift",
       "kind": "IntegerLiteral",
-      "offset": 1927,
-      "length": 2,
-      "value": "15"
-    },
-    {
-      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/CardFeedTemplate\/ThreadDetailCardTemplateFeedView.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1999,
+      "offset": 1877,
       "length": 2,
       "value": "15"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/CardTimelineTemplate\/ThreadCardTemplateTimelineActionBarView.swift",
       "kind": "FloatLiteral",
-      "offset": 4181,
+      "offset": 4319,
       "length": 4,
       "value": "10.0"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/CardTimelineTemplate\/ThreadCardTemplateTimelineActionBarView.swift",
       "kind": "FloatLiteral",
-      "offset": 4236,
+      "offset": 4374,
       "length": 4,
       "value": "40.0"
     },
@@ -33975,14 +34685,147 @@
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/CardTimelineTemplate\/ThreadCardTemplateTimelineView.swift",
       "kind": "IntegerLiteral",
-      "offset": 2259,
+      "offset": 2635,
       "length": 2,
       "value": "16"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/Debug\/ThreadCardDebugSpacingView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1639,
+      "length": 1,
+      "value": "8"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/Debug\/ThreadCardDebugSpacingView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1683,
+      "length": 2,
+      "value": "12"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/Debug\/ThreadCardDebugSpacingView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1733,
+      "length": 2,
+      "value": "16"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/Debug\/ThreadCardDebugSpacingView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1782,
+      "length": 1,
+      "value": "8"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/Debug\/ThreadCardDebugSpacingView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1834,
+      "length": 2,
+      "value": "60"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/Debug\/ThreadCardDebugSpacingView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1905,
+      "length": 2,
+      "value": "30"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/Debug\/ThreadCardDebugSpacingView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1910,
+      "length": 3,
+      "value": "160"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/Debug\/ThreadCardDebugSpacingView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2176,
+      "length": 1,
+      "value": "4"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/Debug\/ThreadCardDebugSpacingView.swift",
+      "kind": "StringLiteral",
+      "offset": 3623,
+      "length": 16,
+      "value": "\"Random heights\""
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/Debug\/ThreadCardDebugSpacingView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3688,
+      "length": 2,
+      "value": "12"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/Debug\/ThreadCardDebugSpacingView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3714,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/Debug\/ThreadCardDebugSpacingView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3718,
+      "length": 1,
+      "value": "6"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/Debug\/ThreadCardDebugSpacingView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3806,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/Debug\/ThreadCardDebugSpacingView.swift",
+      "kind": "StringLiteral",
+      "offset": 3873,
+      "length": 16,
+      "value": "\"Static heights\""
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/Debug\/ThreadCardDebugSpacingView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3938,
+      "length": 2,
+      "value": "12"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/Debug\/ThreadCardDebugSpacingView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3964,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/Debug\/ThreadCardDebugSpacingView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3968,
+      "length": 1,
+      "value": "6"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadCardView\/Debug\/ThreadCardDebugSpacingView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 4056,
+      "length": 5,
+      "value": "false"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ChronicleThreadListContainerView.swift",
       "kind": "BooleanLiteral",
       "offset": 3963,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ChronicleThreadListView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 8088,
       "length": 5,
       "value": "false"
     },
@@ -34045,119 +34888,147 @@
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadTimeLineDesign.swift",
       "kind": "IntegerLiteral",
-      "offset": 2617,
+      "offset": 2698,
+      "length": 1,
+      "value": "8"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadTimeLineDesign.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2767,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadTimeLineDesign.swift",
       "kind": "IntegerLiteral",
-      "offset": 2672,
+      "offset": 2822,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadTimeLineDesign.swift",
       "kind": "IntegerLiteral",
-      "offset": 2722,
-      "length": 2,
-      "value": "46"
-    },
-    {
-      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadTimeLineDesign.swift",
-      "kind": "IntegerLiteral",
-      "offset": 2775,
+      "offset": 2875,
       "length": 1,
       "value": "8"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadTimeLineDesign.swift",
       "kind": "IntegerLiteral",
-      "offset": 2821,
+      "offset": 2921,
       "length": 2,
       "value": "56"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadTimeLineDesign.swift",
       "kind": "IntegerLiteral",
-      "offset": 2876,
+      "offset": 2976,
       "length": 1,
       "value": "8"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadTimeLineDesign.swift",
       "kind": "IntegerLiteral",
-      "offset": 2960,
-      "length": 2,
-      "value": "15"
+      "offset": 3095,
+      "length": 1,
+      "value": "2"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadTimeLineDesign.swift",
       "kind": "IntegerLiteral",
-      "offset": 3031,
-      "length": 2,
-      "value": "14"
+      "offset": 3364,
+      "length": 1,
+      "value": "0"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadTimeLineDesign.swift",
       "kind": "IntegerLiteral",
-      "offset": 3104,
+      "offset": 3520,
       "length": 2,
-      "value": "13"
+      "value": "10"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadTimeLineDesign.swift",
       "kind": "IntegerLiteral",
-      "offset": 3187,
-      "length": 2,
-      "value": "13"
-    },
-    {
-      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadTimeLineDesign.swift",
-      "kind": "IntegerLiteral",
-      "offset": 3266,
+      "offset": 3633,
       "length": 2,
       "value": "12"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadTimeLineDesign.swift",
       "kind": "IntegerLiteral",
-      "offset": 3347,
-      "length": 2,
-      "value": "11"
-    },
-    {
-      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadTimeLineDesign.swift",
-      "kind": "IntegerLiteral",
-      "offset": 3415,
+      "offset": 3718,
       "length": 2,
       "value": "15"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadTimeLineDesign.swift",
       "kind": "IntegerLiteral",
-      "offset": 3488,
+      "offset": 3789,
       "length": 2,
-      "value": "15"
+      "value": "14"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadTimeLineDesign.swift",
       "kind": "IntegerLiteral",
-      "offset": 3565,
-      "length": 2,
-      "value": "15"
-    },
-    {
-      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadTimeLineDesign.swift",
-      "kind": "IntegerLiteral",
-      "offset": 3639,
+      "offset": 3862,
       "length": 2,
       "value": "13"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadTimeLineDesign.swift",
       "kind": "IntegerLiteral",
-      "offset": 3711,
+      "offset": 3945,
+      "length": 2,
+      "value": "13"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadTimeLineDesign.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4024,
+      "length": 2,
+      "value": "12"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadTimeLineDesign.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4105,
+      "length": 2,
+      "value": "11"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadTimeLineDesign.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4173,
+      "length": 2,
+      "value": "15"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadTimeLineDesign.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4246,
+      "length": 2,
+      "value": "15"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadTimeLineDesign.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4323,
+      "length": 2,
+      "value": "15"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadTimeLineDesign.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4397,
+      "length": 2,
+      "value": "13"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/ChronicleView\/Views\/ThreadTimeLineDesign.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4469,
       "length": 2,
       "value": "13"
     },
@@ -34409,7 +35280,7 @@
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/EchoView\/Views\/EchoCommentListContainerView.swift",
       "kind": "BooleanLiteral",
-      "offset": 16911,
+      "offset": 17388,
       "length": 5,
       "value": "false"
     },
@@ -34575,6 +35446,20 @@
       "value": "[]"
     },
     {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/GossipStack\/Core\/GSKDeviceInfoService.swift",
+      "kind": "StringLiteral",
+      "offset": 1442,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/GossipStack\/Core\/GSKDeviceInfoService.swift",
+      "kind": "StringLiteral",
+      "offset": 1591,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Models\/ContentData.swift",
       "kind": "StringLiteral",
       "offset": 2920,
@@ -34640,14 +35525,14 @@
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Models\/ContentData.swift",
       "kind": "Array",
-      "offset": 4291,
+      "offset": 4824,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Models\/ContentData.swift",
       "kind": "Array",
-      "offset": 5103,
+      "offset": 5636,
       "length": 2,
       "value": "[]"
     },
@@ -34717,23 +35602,37 @@
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Models\/Post.swift",
       "kind": "BooleanLiteral",
-      "offset": 4953,
+      "offset": 5396,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Models\/Post.swift",
       "kind": "BooleanLiteral",
-      "offset": 4990,
+      "offset": 5429,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Models\/Post.swift",
+      "kind": "BooleanLiteral",
+      "offset": 5466,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Models\/Post.swift",
       "kind": "IntegerLiteral",
-      "offset": 5032,
+      "offset": 5508,
       "length": 1,
       "value": "0"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Models\/Post.swift",
+      "kind": "BooleanLiteral",
+      "offset": 10235,
+      "length": 5,
+      "value": "false"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Network\/APIFetchSorting.swift",
@@ -34801,105 +35700,105 @@
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Network\/HTTPHeaderBuilder.swift",
       "kind": "StringLiteral",
-      "offset": 1324,
+      "offset": 1311,
       "length": 9,
       "value": "\"page-id\""
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Network\/HTTPHeaderBuilder.swift",
       "kind": "StringLiteral",
-      "offset": 1373,
+      "offset": 1360,
       "length": 12,
       "value": "\"project-id\""
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Network\/HTTPHeaderBuilder.swift",
       "kind": "StringLiteral",
-      "offset": 1421,
+      "offset": 1408,
       "length": 8,
       "value": "\"app-id\""
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Network\/HTTPHeaderBuilder.swift",
       "kind": "StringLiteral",
-      "offset": 1467,
+      "offset": 1454,
       "length": 10,
       "value": "\"sso-user\""
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Network\/HTTPHeaderBuilder.swift",
       "kind": "StringLiteral",
-      "offset": 1515,
+      "offset": 1502,
       "length": 10,
       "value": "\"sso-hash\""
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Network\/HTTPHeaderBuilder.swift",
       "kind": "StringLiteral",
-      "offset": 1564,
+      "offset": 1551,
       "length": 10,
       "value": "\"platform\""
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Network\/HTTPHeaderBuilder.swift",
       "kind": "StringLiteral",
-      "offset": 1614,
+      "offset": 1601,
       "length": 12,
       "value": "\"os-version\""
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Network\/HTTPHeaderBuilder.swift",
       "kind": "StringLiteral",
-      "offset": 1667,
+      "offset": 1654,
       "length": 13,
       "value": "\"sdk-version\""
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Network\/HTTPHeaderBuilder.swift",
       "kind": "StringLiteral",
-      "offset": 1722,
+      "offset": 1709,
       "length": 14,
       "value": "\"Content-Type\""
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Network\/HTTPHeaderBuilder.swift",
       "kind": "StringLiteral",
-      "offset": 1775,
+      "offset": 1762,
       "length": 15,
       "value": "\"ios-bundle-id\""
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Network\/HTTPHeaderBuilder.swift",
       "kind": "StringLiteral",
-      "offset": 1830,
+      "offset": 1817,
       "length": 14,
       "value": "\"x-origin-url\""
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Network\/HTTPHeaderBuilder.swift",
       "kind": "StringLiteral",
-      "offset": 1881,
+      "offset": 1868,
       "length": 8,
       "value": "\"Accept\""
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Network\/HTTPHeaderBuilder.swift",
       "kind": "StringLiteral",
-      "offset": 1931,
+      "offset": 1918,
       "length": 14,
       "value": "\"view-session\""
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Network\/HTTPHeaderBuilder.swift",
       "kind": "StringLiteral",
-      "offset": 2087,
+      "offset": 2074,
       "length": 5,
       "value": "\"ios\""
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Network\/HTTPHeaderBuilder.swift",
       "kind": "StringLiteral",
-      "offset": 2180,
+      "offset": 2167,
       "length": 18,
       "value": "\"application\/json\""
     },
@@ -34990,7 +35889,7 @@
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Network\/NetworkService.swift",
       "kind": "FloatLiteral",
-      "offset": 16787,
+      "offset": 16799,
       "length": 3,
       "value": "1.0"
     },
@@ -35026,6 +35925,34 @@
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Services\/Caching\/ImageCache.swift",
       "kind": "IntegerLiteral",
       "offset": 2456,
+      "length": 4,
+      "value": "1024"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Services\/Caching\/ImageCache.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3783,
+      "length": 2,
+      "value": "50"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Services\/Caching\/ImageCache.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3813,
+      "length": 2,
+      "value": "20"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Services\/Caching\/ImageCache.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3818,
+      "length": 4,
+      "value": "1024"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Services\/Caching\/ImageCache.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3825,
       "length": 4,
       "value": "1024"
     },
@@ -35248,29 +36175,36 @@
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/ConfirmationDialogView\/ConfirmationDialog.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1128,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/ConfirmationDialogView\/ConfirmationDialog.swift",
       "kind": "StringLiteral",
-      "offset": 1738,
+      "offset": 1788,
       "length": 8,
       "value": "\"Cancel\""
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/ConfirmationDialogView\/ConfirmationDialog.swift",
       "kind": "BooleanLiteral",
-      "offset": 1778,
+      "offset": 1828,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/ConfirmationDialogView\/ConfirmationDialog.swift",
       "kind": "StringLiteral",
-      "offset": 5437,
+      "offset": 6459,
       "length": 8,
       "value": "\"Cancel\""
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/ConfirmationDialogView\/ConfirmationDialog.swift",
       "kind": "BooleanLiteral",
-      "offset": 5477,
+      "offset": 6499,
       "length": 4,
       "value": "true"
     },
@@ -35403,44 +36337,72 @@
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/Extensions\/View+Utils.swift",
       "kind": "IntegerLiteral",
-      "offset": 1507,
+      "offset": 1709,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/Extensions\/View+Utils.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1745,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/Extensions\/View+Utils.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2053,
       "length": 2,
       "value": "12"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/Extensions\/View+Utils.swift",
       "kind": "FloatLiteral",
-      "offset": 1552,
+      "offset": 2098,
       "length": 3,
       "value": "0.3"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/Extensions\/View+Utils.swift",
       "kind": "IntegerLiteral",
-      "offset": 1668,
+      "offset": 2214,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/Extensions\/View+Utils.swift",
       "kind": "FloatLiteral",
-      "offset": 1719,
+      "offset": 2265,
       "length": 4,
       "value": "0.06"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/Extensions\/View+Utils.swift",
       "kind": "IntegerLiteral",
-      "offset": 1757,
+      "offset": 2303,
       "length": 1,
       "value": "8"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/Extensions\/View+Utils.swift",
       "kind": "IntegerLiteral",
-      "offset": 1786,
+      "offset": 2332,
       "length": 1,
       "value": "2"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/Extensions\/View+Utils.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3052,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/Extensions\/View+Utils.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3087,
+      "length": 1,
+      "value": "0"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/ImagePreviewView\/ImagePreviewCarousel.swift",
@@ -35611,13 +36573,6 @@
       "value": "0"
     },
     {
-      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/ImagePreviewView\/MediaView.swift",
-      "kind": "BooleanLiteral",
-      "offset": 806,
-      "length": 4,
-      "value": "true"
-    },
-    {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/ReportView\/ReportDescriptionView.swift",
       "kind": "IntegerLiteral",
       "offset": 1353,
@@ -35690,21 +36645,21 @@
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/RichTextEditor\/GifGallery\/GifGalleryView.swift",
       "kind": "IntegerLiteral",
-      "offset": 789,
+      "offset": 817,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/RichTextEditor\/GifGallery\/GifGalleryView.swift",
       "kind": "IntegerLiteral",
-      "offset": 832,
+      "offset": 860,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/RichTextEditor\/GifGallery\/GifGalleryView.swift",
       "kind": "BooleanLiteral",
-      "offset": 5488,
+      "offset": 6026,
       "length": 4,
       "value": "true"
     },
@@ -35872,21 +36827,21 @@
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/RichTextEditor\/PollFormView\/PollForm.swift",
       "kind": "IntegerLiteral",
-      "offset": 1139,
+      "offset": 1158,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/RichTextEditor\/PollFormView\/PollForm.swift",
       "kind": "IntegerLiteral",
-      "offset": 1234,
+      "offset": 1253,
       "length": 1,
       "value": "6"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/RichTextEditor\/PollFormView\/PollForm.swift",
       "kind": "IntegerLiteral",
-      "offset": 1342,
+      "offset": 1361,
       "length": 2,
       "value": "80"
     },
@@ -35900,21 +36855,14 @@
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/RichTextEditor\/ComposerContainerView.swift",
       "kind": "IntegerLiteral",
-      "offset": 1162,
+      "offset": 1814,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/RichTextEditor\/ComposerContainerView.swift",
-      "kind": "BooleanLiteral",
-      "offset": 1211,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/RichTextEditor\/ComposerContainerView.swift",
       "kind": "IntegerLiteral",
-      "offset": 1259,
+      "offset": 1858,
       "length": 2,
       "value": "60"
     },
@@ -35954,13 +36902,6 @@
       "value": "80"
     },
     {
-      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/RichTextEditor\/ComposerOverlayView.swift",
-      "kind": "BooleanLiteral",
-      "offset": 1328,
-      "length": 5,
-      "value": "false"
-    },
-    {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/RichTextEditor\/ComposerSuggestionListView.swift",
       "kind": "IntegerLiteral",
       "offset": 1350,
@@ -35977,84 +36918,133 @@
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/RichTextEditor\/ComposerTextView.swift",
       "kind": "BooleanLiteral",
-      "offset": 3707,
+      "offset": 4683,
       "length": 5,
       "value": "false"
     },
     {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/RichTextEditor\/ComposerTextView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5910,
+      "length": 2,
+      "value": "24"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/RichTextEditor\/ComposerTextView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5970,
+      "length": 1,
+      "value": "2"
+    },
+    {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/RichTextEditor\/ComposerToolbarView.swift",
       "kind": "FloatLiteral",
-      "offset": 2461,
+      "offset": 2792,
       "length": 3,
       "value": "0.0"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/RichTextEditor\/ComposerToolbarView.swift",
       "kind": "BooleanLiteral",
-      "offset": 5860,
+      "offset": 6953,
       "length": 5,
       "value": "false"
     },
     {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/RichTextEditor\/ComposerToolbarView.swift",
+      "kind": "FloatLiteral",
+      "offset": 6986,
+      "length": 3,
+      "value": "1.0"
+    },
+    {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/RichTextEditor\/ComposerViewModel.swift",
       "kind": "StringLiteral",
-      "offset": 1178,
+      "offset": 1181,
       "length": 25,
       "value": "\"gs.composer.atomicToken\""
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/RichTextEditor\/ComposerViewModel.swift",
       "kind": "StringLiteral",
-      "offset": 1361,
+      "offset": 1364,
       "length": 23,
       "value": "\"gs.composer.tokenType\""
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/RichTextEditor\/ComposerViewModel.swift",
       "kind": "Array",
-      "offset": 3847,
+      "offset": 3834,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/RichTextEditor\/ComposerViewModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 4164,
+      "offset": 4319,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/RichTextEditor\/ComposerViewModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 4531,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/RichTextEditor\/ComposerViewModel.swift",
       "kind": "Array",
-      "offset": 4274,
+      "offset": 4641,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/RichTextEditor\/ComposerViewModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 4597,
+      "offset": 4960,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/RichTextEditor\/ComposerViewModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 5518,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/RichTextEditor\/ComposerViewModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 6642,
+      "offset": 5854,
+      "length": 2,
+      "value": "52"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/RichTextEditor\/ComposerViewModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 6245,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/RichTextEditor\/ComposerViewModel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 8416,
       "length": 2,
       "value": "16"
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/RichTextEditor\/ComposerViewModel.swift",
       "kind": "StringLiteral",
-      "offset": 6833,
+      "offset": 8607,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/RichTextEditor\/PhotoPickerRepresentable.swift",
       "kind": "IntegerLiteral",
-      "offset": 2996,
+      "offset": 3750,
       "length": 1,
       "value": "0"
     },
@@ -36257,56 +37247,49 @@
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/ToastView\/GSKToastEventType.swift",
       "kind": "StringLiteral",
-      "offset": 5142,
-      "length": 25,
-      "value": "\"post.reply.create.error\""
-    },
-    {
-      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/ToastView\/GSKToastEventType.swift",
-      "kind": "StringLiteral",
-      "offset": 5246,
+      "offset": 5125,
       "length": 19,
       "value": "\"post.update.error\""
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/ToastView\/GSKToastEventType.swift",
       "kind": "StringLiteral",
-      "offset": 5345,
+      "offset": 5224,
       "length": 19,
       "value": "\"post.delete.error\""
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/ToastView\/GSKToastEventType.swift",
       "kind": "StringLiteral",
-      "offset": 5470,
+      "offset": 5349,
       "length": 22,
       "value": "\"post.permalink.error\""
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/ToastView\/GSKToastEventType.swift",
       "kind": "StringLiteral",
-      "offset": 5590,
+      "offset": 5469,
       "length": 26,
       "value": "\"post.replies.fetch.error\""
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/ToastView\/GSKToastEventType.swift",
       "kind": "StringLiteral",
-      "offset": 5714,
+      "offset": 5593,
       "length": 19,
       "value": "\"posts.fetch.error\""
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/ToastView\/GSKToastEventType.swift",
       "kind": "StringLiteral",
-      "offset": 5834,
+      "offset": 5713,
       "length": 18,
       "value": "\"post.fetch.error\""
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/ToastView\/GSKToastEventType.swift",
       "kind": "StringLiteral",
-      "offset": 5960,
+      "offset": 5839,
       "length": 24,
       "value": "\"post.user_action.error\""
     },
@@ -36717,6 +37700,13 @@
       "value": "false"
     },
     {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/GSLinkPreviewSkeletonView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1060,
+      "length": 5,
+      "value": "false"
+    },
+    {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/SharedUI\/GSLinkPreviewView.swift",
       "kind": "IntegerLiteral",
       "offset": 824,
@@ -36936,9 +37926,58 @@
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/UIThemes\/Colors\/GSKChronicleViewTheme.swift",
       "kind": "StringLiteral",
-      "offset": 1774,
+      "offset": 3264,
       "length": 18,
       "value": "\"gsEchoBackground\""
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/UIThemes\/Colors\/GSKChronicleViewTheme.swift",
+      "kind": "StringLiteral",
+      "offset": 3347,
+      "length": 32,
+      "value": "\"gsChronicleSearchBarBackground\""
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/UIThemes\/Colors\/GSKChronicleViewTheme.swift",
+      "kind": "StringLiteral",
+      "offset": 3447,
+      "length": 35,
+      "value": "\"gsChronicleSearchCancelButtonText\""
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/UIThemes\/Colors\/GSKChronicleViewTheme.swift",
+      "kind": "StringLiteral",
+      "offset": 3545,
+      "length": 30,
+      "value": "\"gsChronicleSearchClearButton\""
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/UIThemes\/Colors\/GSKChronicleViewTheme.swift",
+      "kind": "StringLiteral",
+      "offset": 3644,
+      "length": 36,
+      "value": "\"gsChronicleSearchResultsBackground\""
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/UIThemes\/Colors\/GSKChronicleViewTheme.swift",
+      "kind": "StringLiteral",
+      "offset": 3747,
+      "length": 34,
+      "value": "\"gsChronicleSearchSuggestionTitle\""
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/UIThemes\/Colors\/GSKChronicleViewTheme.swift",
+      "kind": "StringLiteral",
+      "offset": 3851,
+      "length": 37,
+      "value": "\"gsChronicleSearchSuggestionSubtitle\""
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/UIThemes\/Colors\/GSKChronicleViewTheme.swift",
+      "kind": "StringLiteral",
+      "offset": 3960,
+      "length": 39,
+      "value": "\"gsChronicleSearchSuggestionBackground\""
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/UIThemes\/Colors\/GSKContentViewTheme.swift",
@@ -37335,7 +38374,7 @@
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/GossipStackSDK.swift",
       "kind": "BooleanLiteral",
-      "offset": 13610,
+      "offset": 13708,
       "length": 5,
       "value": "false"
     },
@@ -37391,434 +38430,483 @@
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 2210,
+      "offset": 2212,
+      "length": 32,
+      "value": "\"gsChronicleSearchBarBackground\""
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "kind": "StringLiteral",
+      "offset": 2442,
+      "length": 35,
+      "value": "\"gsChronicleSearchCancelButtonText\""
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "kind": "StringLiteral",
+      "offset": 2665,
+      "length": 30,
+      "value": "\"gsChronicleSearchClearButton\""
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "kind": "StringLiteral",
+      "offset": 2895,
+      "length": 36,
+      "value": "\"gsChronicleSearchResultsBackground\""
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "kind": "StringLiteral",
+      "offset": 3137,
+      "length": 39,
+      "value": "\"gsChronicleSearchSuggestionBackground\""
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "kind": "StringLiteral",
+      "offset": 3378,
+      "length": 37,
+      "value": "\"gsChronicleSearchSuggestionSubtitle\""
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "kind": "StringLiteral",
+      "offset": 3611,
+      "length": 34,
+      "value": "\"gsChronicleSearchSuggestionTitle\""
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "kind": "StringLiteral",
+      "offset": 3835,
       "length": 31,
       "value": "\"gsCommentSeeRepliesBackground\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 2419,
+      "offset": 4044,
       "length": 25,
       "value": "\"gsCommentSeeRepliesText\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 2608,
+      "offset": 4233,
       "length": 18,
       "value": "\"gsContentHashtag\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 2784,
+      "offset": 4409,
       "length": 15,
       "value": "\"gsContentLink\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 2963,
+      "offset": 4588,
       "length": 18,
       "value": "\"gsContentMention\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 3139,
+      "offset": 4764,
       "length": 15,
       "value": "\"gsContentText\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 3322,
+      "offset": 4947,
       "length": 20,
       "value": "\"gsEchoActionButton\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 3522,
+      "offset": 5147,
       "length": 26,
       "value": "\"gsEchoActionButtonActive\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 3712,
+      "offset": 5337,
       "length": 18,
       "value": "\"gsEchoBackground\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 3936,
+      "offset": 5561,
       "length": 39,
       "value": "\"gsEchoLoadMoreContentButtonBackground\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 4174,
+      "offset": 5799,
       "length": 38,
       "value": "\"gsEchoLoadMoreContentButtonTextColor\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 4398,
+      "offset": 6023,
       "length": 29,
       "value": "\"gsEchoNavBarActiveSortBadge\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 4617,
+      "offset": 6242,
       "length": 31,
       "value": "\"gsEchoNavBarInactiveSortBadge\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 4824,
+      "offset": 6449,
       "length": 24,
       "value": "\"gsEchoNavBarSortFilter\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 5012,
+      "offset": 6637,
       "length": 18,
       "value": "\"gsEchoNavBarText\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 5216,
+      "offset": 6841,
       "length": 29,
       "value": "\"gsEchoNavBarTextActiveBadge\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 5435,
+      "offset": 7060,
       "length": 31,
       "value": "\"gsEchoNavBarTextInactiveBadge\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 5653,
+      "offset": 7278,
       "length": 32,
       "value": "\"gsEchoNewCommentHighlightColor\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 5863,
+      "offset": 7488,
       "length": 25,
       "value": "\"gsEchoPreviewBackground\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 6060,
+      "offset": 7685,
       "length": 22,
       "value": "\"gsEchoPreviewSkimmer\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 6250,
+      "offset": 7875,
       "length": 20,
       "value": "\"gsEditorBackground\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 6440,
+      "offset": 8065,
       "length": 21,
       "value": "\"gsEditorPlaceholder\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 6635,
+      "offset": 8260,
       "length": 23,
       "value": "\"gsEditorToolbarAction\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 6840,
+      "offset": 8465,
       "length": 27,
       "value": "\"gsEditorToolbarBackground\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 7041,
+      "offset": 8666,
       "length": 23,
       "value": "\"gsEditorToolbarSubmit\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 7254,
+      "offset": 8879,
       "length": 31,
       "value": "\"gsExpandOrCollapseContentText\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 7469,
+      "offset": 9094,
       "length": 28,
       "value": "\"gsFloatingButtonBackground\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 7669,
+      "offset": 9294,
       "length": 22,
       "value": "\"gsFloatingButtonIcon\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 7859,
+      "offset": 9484,
       "length": 20,
       "value": "\"gsObjectBackground\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 8049,
+      "offset": 9674,
       "length": 21,
       "value": "\"gsObjectEditedBadge\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 8238,
+      "offset": 9863,
       "length": 20,
       "value": "\"gsObjectGutterLine\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 8438,
+      "offset": 10063,
       "length": 26,
       "value": "\"gsObjectPinnedBackground\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 8632,
+      "offset": 10257,
       "length": 20,
       "value": "\"gsObjectPinnedText\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 8816,
+      "offset": 10441,
       "length": 18,
       "value": "\"gsObjectPostDate\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 8998,
+      "offset": 10623,
       "length": 18,
       "value": "\"gsObjectUsername\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 9178,
+      "offset": 10803,
       "length": 17,
       "value": "\"gsPollAddChoice\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 9359,
+      "offset": 10984,
       "length": 18,
       "value": "\"gsPollBackground\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 9535,
+      "offset": 11160,
       "length": 15,
       "value": "\"gsPollBarFill\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 9728,
+      "offset": 11353,
       "length": 25,
       "value": "\"gsPollBarSelectedStroke\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 9913,
+      "offset": 11538,
       "length": 16,
       "value": "\"gsPollBarTrack\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 10083,
+      "offset": 11708,
       "length": 13,
       "value": "\"gsPollBgBar\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 10266,
+      "offset": 11891,
       "length": 21,
       "value": "\"gsPollConnectorLine\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 10451,
+      "offset": 12076,
       "length": 18,
       "value": "\"gsPollFooterText\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 10635,
+      "offset": 12260,
       "length": 19,
       "value": "\"gsPollOptionLabel\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 10826,
+      "offset": 12451,
       "length": 22,
       "value": "\"gsPollPercentageText\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 11014,
+      "offset": 12639,
       "length": 19,
       "value": "\"gsPollProgressBar\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 11205,
+      "offset": 12830,
       "length": 22,
       "value": "\"gsPollSecondaryLabel\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 11403,
+      "offset": 13028,
       "length": 24,
       "value": "\"gsToastErrorBackground\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 11591,
+      "offset": 13216,
       "length": 18,
       "value": "\"gsToastErrorIcon\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 11773,
+      "offset": 13398,
       "length": 18,
       "value": "\"gsToastErrorText\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 11965,
+      "offset": 13590,
       "length": 23,
       "value": "\"gsToastInfoBackground\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 12150,
+      "offset": 13775,
       "length": 17,
       "value": "\"gsToastInfoIcon\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 12329,
+      "offset": 13954,
       "length": 17,
       "value": "\"gsToastInfoText\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 12526,
+      "offset": 14151,
       "length": 26,
       "value": "\"gsToastSuccessBackground\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 12720,
+      "offset": 14345,
       "length": 20,
       "value": "\"gsToastSuccessIcon\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 12908,
+      "offset": 14533,
       "length": 20,
       "value": "\"gsToastSuccessText\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 13108,
+      "offset": 14733,
       "length": 26,
       "value": "\"gsToastWarningBackground\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 13302,
+      "offset": 14927,
       "length": 20,
       "value": "\"gsToastWarningIcon\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 13490,
+      "offset": 15115,
       "length": 20,
       "value": "\"gsToastWarningText\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 13797,
+      "offset": 15422,
       "length": 9,
       "value": "\"dislike\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 13946,
+      "offset": 15571,
       "length": 6,
       "value": "\"like\""
     },
     {
       "filePath": "\/Users\/nicolas\/Library\/Developer\/Xcode\/DerivedData\/GossipStack-fplyxjijpdudndftkwfkmefoiqtn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/GossipStack\/IntermediateBuildFilesPath\/GossipStack.build\/Release-iphonesimulator\/GossipStack.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 14094,
+      "offset": 15719,
       "length": 7,
       "value": "\"reply\""
     }

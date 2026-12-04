@@ -7,7 +7,7 @@ GossipStack provides ready-to-use commenting [Echo](https://gossipstack.com/prod
 ## Prerequisites
 
 - iOS 18.6 or later
-- Xcode 26.2 or later
+- Xcode 27 or later
 - Swift 5.9 or later
 - CocoaPods (or Swift Package Manager)
 - A GossipStack account with an active **Echo** or **Chronicle** subscription
