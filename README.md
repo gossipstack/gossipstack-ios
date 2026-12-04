@@ -20,17 +20,7 @@ Your app-id and project-id will be available in the dashboard once your applicat
 
 ### CocoaPods
 
-Add the SDK to your `Podfile`:
-
-```ruby
-pod 'GossipStack'
-```
-
-Then run:
-
-```bash
-pod install
-```
+> **Deprecated:** CocoaPods Trunk became read-only on December 2nd, 2026 and no longer accepts new Podspecs. GossipStack versions **2.0.1 and later are not published to CocoaPods**. `2.0.0` remains the last version available via CocoaPods — use Swift Package Manager for any newer version.
 
 ### Swift Package Manager
 
