@@ -35427,7 +35427,7 @@
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Features\/EchoView\/GSKEchoView.swift",
       "kind": "BooleanLiteral",
-      "offset": 15510,
+      "offset": 15612,
       "length": 4,
       "value": "true"
     },
@@ -35896,7 +35896,7 @@
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Security\/HMACHelper.swift",
       "kind": "StringLiteral",
-      "offset": 794,
+      "offset": 802,
       "length": 44,
       "value": "\"$%5kH5U$6XBmc54bHvmqK3ZPG#1v3R3ZUhs@*$eV7y\""
     },
@@ -37862,8 +37862,29 @@
     },
     {
       "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Storage\/SharedStorage.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1487,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Storage\/SharedStorage.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1491,
+      "length": 2,
+      "value": "60"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Storage\/SharedStorage.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1496,
+      "length": 2,
+      "value": "60"
+    },
+    {
+      "filePath": "\/Users\/nicolas\/Documents\/git\/featurable-ios-sdk\/GossipStacksSDK\/GossipStack\/Storage\/SharedStorage.swift",
       "kind": "Dictionary",
-      "offset": 1239,
+      "offset": 1645,
       "length": 3,
       "value": "[]"
     },

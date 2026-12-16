@@ -9,7 +9,7 @@ GossipStack provides ready-to-use commenting [Echo](https://gossipstack.com/prod
 - iOS 18.6 or later
 - Xcode 27 or later
 - Swift 5.9 or later
-- CocoaPods (or Swift Package Manager)
+- Swift Package Manager
 - A GossipStack account with an active **Echo** or **Chronicle** subscription
 
 > Don't have an account yet? Head over to dashboard.gossipstack.com, create your account,
@@ -20,7 +20,7 @@ Your app-id and project-id will be available in the dashboard once your applicat
 
 ### CocoaPods
 
-> **Deprecated:** CocoaPods Trunk became read-only on December 2nd, 2026 and no longer accepts new Podspecs. GossipStack versions **2.0.1 and later are not published to CocoaPods**. `2.0.0` remains the last version available via CocoaPods — use Swift Package Manager for any newer version.
+> **Deprecated:** CocoaPods Trunk became read-only on December 2nd, 2026 and no longer accepts new Podspecs. Use Swift Package Manager for any newer version.
 
 ### Swift Package Manager
 

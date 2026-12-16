@@ -6,19 +6,19 @@
 	<dict>
 		<key>ios-arm64/GossipStack.framework/Assets.car</key>
 		<data>
-		y5dEkKTMT2gGyfwUaGTiklUAGHc=
+		UTk8elbIIeNddR2IOul+1jnGhUg=
 		</data>
 		<key>ios-arm64/GossipStack.framework/GossipStack</key>
 		<data>
-		cOq06I0a9WfaTABw2jx6/sSr+K8=
+		VJh1xGA7ccZXgEagYNaZnmKGDvg=
 		</data>
 		<key>ios-arm64/GossipStack.framework/Info.plist</key>
 		<data>
-		yohLEXvonOjIttmpKtnRLFnRp5s=
+		TEQIsNvdJO8wo/Q2afZYj00eJgw=
 		</data>
 		<key>ios-arm64/GossipStack.framework/Modules/GossipStack.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		BPcPfx82tywXudCugpGF0Z2Cy4A=
+		lMgi10NKjZrQkXE7ez9jSO23kyo=
 		</data>
 		<key>ios-arm64/GossipStack.framework/Modules/GossipStack.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
@@ -398,15 +398,15 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/GossipStack.framework/GossipStack</key>
 		<data>
-		N9bEfe5sbwkUS+KMTlUgxjcFe/o=
+		YFt3HfDBybe6aqiT3snafA/BeE8=
 		</data>
 		<key>ios-arm64_x86_64-simulator/GossipStack.framework/Info.plist</key>
 		<data>
-		i8zXamo3/IgUg9F+gBEqxWjzpUg=
+		KHCLzcCbc22Ve8H3NGWKChJrQMc=
 		</data>
 		<key>ios-arm64_x86_64-simulator/GossipStack.framework/Modules/GossipStack.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		Ryf8IFGZrZWGm5UsXG5WZPJnppo=
+		6umKLRZ9xxkATFsTEGvJqHIYoU8=
 		</data>
 		<key>ios-arm64_x86_64-simulator/GossipStack.framework/Modules/GossipStack.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -422,7 +422,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/GossipStack.framework/Modules/GossipStack.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		Ryf8IFGZrZWGm5UsXG5WZPJnppo=
+		6umKLRZ9xxkATFsTEGvJqHIYoU8=
 		</data>
 		<key>ios-arm64_x86_64-simulator/GossipStack.framework/Modules/GossipStack.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -438,7 +438,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/GossipStack.framework/_CodeSignature/CodeResources</key>
 		<data>
-		pVEcSfQ65KVI9191nBXyTlIweXY=
+		9MBrk1RSuR7aUKI16ImAZrzaHLw=
 		</data>
 		<key>ios-arm64_x86_64-simulator/GossipStack.framework/da.lproj/Localizable.strings</key>
 		<dict>
@@ -807,28 +807,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			QOlspKUWOYDc/CMk5ZD2ZY74y/M/xQIVc0EgOSwYjyQ=
+			DGk2T1Ct5ZNhV0gzXJoLIIwwz+VvCUa7A6VabRAEJAU=
 			</data>
 		</dict>
 		<key>ios-arm64/GossipStack.framework/GossipStack</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			2wEamieSJwjcf1R02szUExztreUD3LD/HJ4yPcrL/YM=
+			b5sxRyB0DdcjcIyyMygaK/7A1/6Le+mXq4lsX8gECvI=
 			</data>
 		</dict>
 		<key>ios-arm64/GossipStack.framework/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			OAdEsiJgzjXu5ZCUgUJcu2N742/d6c6ttTzY4bBB6uk=
+			QpVPWkw9S7l650eS1bZtcQXcyiqtHnPbL4AvRPNY1tc=
 			</data>
 		</dict>
 		<key>ios-arm64/GossipStack.framework/Modules/GossipStack.swiftmodule/arm64-apple-ios.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			6cNtWrpjFW3X7uV/0Xgqq18BSgOqV6rawRfuvz0Qxz0=
+			eRmK0i518tCSBmmH1hpjRkdTZh5ssKa9REZ3CwYyyiE=
 			</data>
 		</dict>
 		<key>ios-arm64/GossipStack.framework/Modules/GossipStack.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
@@ -1223,21 +1223,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			eNV7svzzKshz/a4Flqmc2xw5i0i6e5MjjFsXuJBD2SQ=
+			6+XYiHTasmqTbmooZXbeFXrXd+QjLRbiMxz2K61JCD4=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/GossipStack.framework/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			jRdK2NVHNIGURjJ1qPCwhtJeXdhFo0JNZqMmuZDWEzI=
+			M7NA6fXvWcSO6UqRaVO072CXZFYyXDEXqNbg4B+yUcE=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/GossipStack.framework/Modules/GossipStack.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			1KeJoCqT5QjAnsDk9gX5ApXh+jW704SSpEze+b36WzU=
+			5jhclIK+akwnOijLVCNdnxHgIknsuyOyTDAgHqpDL78=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/GossipStack.framework/Modules/GossipStack.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -1265,7 +1265,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			1KeJoCqT5QjAnsDk9gX5ApXh+jW704SSpEze+b36WzU=
+			5jhclIK+akwnOijLVCNdnxHgIknsuyOyTDAgHqpDL78=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/GossipStack.framework/Modules/GossipStack.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -1293,7 +1293,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Xo09celSN5PcBDFgJR8CX1k2hsurmgDeSjw9pzFzwWk=
+			+LtM5GqkhED35ggoSfN3QwNn6tHQwnUL+5lAS9sqpUI=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/GossipStack.framework/da.lproj/Localizable.strings</key>

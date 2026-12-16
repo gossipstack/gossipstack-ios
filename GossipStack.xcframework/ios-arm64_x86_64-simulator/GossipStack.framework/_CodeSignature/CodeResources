@@ -10,11 +10,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		i8zXamo3/IgUg9F+gBEqxWjzpUg=
+		KHCLzcCbc22Ve8H3NGWKChJrQMc=
 		</data>
 		<key>Modules/GossipStack.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		Ryf8IFGZrZWGm5UsXG5WZPJnppo=
+		6umKLRZ9xxkATFsTEGvJqHIYoU8=
 		</data>
 		<key>Modules/GossipStack.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -30,11 +30,11 @@
 		</data>
 		<key>Modules/GossipStack.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		cZnFLBcWnAkaO83P3gqaTZk8DSA=
+		DQpU1+tOdxAUNMK+nzwDXOvKrG8=
 		</data>
 		<key>Modules/GossipStack.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		Ryf8IFGZrZWGm5UsXG5WZPJnppo=
+		6umKLRZ9xxkATFsTEGvJqHIYoU8=
 		</data>
 		<key>Modules/GossipStack.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -50,7 +50,7 @@
 		</data>
 		<key>Modules/GossipStack.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		I/RIhTbDlNuLqX7BuE/GAZUPNT0=
+		eAbmFQnkPl7TOePJCAE3n4gS9VI=
 		</data>
 		<key>da.lproj/Localizable.strings</key>
 		<dict>
@@ -426,7 +426,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			1KeJoCqT5QjAnsDk9gX5ApXh+jW704SSpEze+b36WzU=
+			5jhclIK+akwnOijLVCNdnxHgIknsuyOyTDAgHqpDL78=
 			</data>
 		</dict>
 		<key>Modules/GossipStack.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -454,14 +454,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			OziLySrbWHEYIctbPSpuLc5FXGfB2xeXOulE5y7HFbg=
+			dBw/lLfAB0CpJ6Jcw5quytxHrSf9qyPTAKtw4DHU7HY=
 			</data>
 		</dict>
 		<key>Modules/GossipStack.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			1KeJoCqT5QjAnsDk9gX5ApXh+jW704SSpEze+b36WzU=
+			5jhclIK+akwnOijLVCNdnxHgIknsuyOyTDAgHqpDL78=
 			</data>
 		</dict>
 		<key>Modules/GossipStack.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -489,7 +489,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			PWjxSndGN+VnV/u/Hh6hMHwEtu2NUau6Oi5uTFh4GJI=
+			Ig/Gx7DqxKrTaJxkdszE//etXvHnRbZNJZj1Sbfm47k=
 			</data>
 		</dict>
 		<key>da.lproj/Localizable.strings</key>
